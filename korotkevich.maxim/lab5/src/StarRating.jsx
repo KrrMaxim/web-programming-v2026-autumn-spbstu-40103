@@ -34,6 +34,7 @@ export default function StarRating({stars = 5, rating = 0, onRate}) {
         <span
           key={i}
           className="star"
+          data-testid="rating-star"
           style={{'--fill': `${part * 100}%`}}
           onMouseEnter={() => setHover(i)}
           onClick={() => handleClick(i)}

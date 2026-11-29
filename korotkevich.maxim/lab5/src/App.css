@@ -2,6 +2,7 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
 }
+
 .app {
   max-width: 800px;
   margin: 20px auto;
@@ -16,18 +17,22 @@ body {
   border: 1px solid #ddd;
   border-radius: 8px;
 }
+
 .book-cover {
   width: 120px;
   height: 180px;
   background: #eee;
 }
+
 .book-info h3 {
   margin: 0 0 8px;
 }
+
 .book-desc {
   color: #444;
   margin: 8px 0;
 }
+
 .book-price {
   font-weight: bold;
 }

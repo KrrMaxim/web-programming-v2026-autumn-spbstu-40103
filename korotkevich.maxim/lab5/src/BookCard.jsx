@@ -3,7 +3,7 @@ import {getRating} from './books';
 
 export default function BookCard({book, onRate}) {
   return (
-    <div className="book-card">
+    <div className="book-card" data-testid="book-card">
       <img className="book-cover" src={book.cover} alt={book.title} />
 
       <div className="book-info">
