@@ -7,15 +7,21 @@ export default function StarRating({stars = 5, rating = 0, onRate}) {
   const [userRating, setUserRating] = useState(null);
 
   useEffect(() => {
-    if (userRating === null) return;
+    if (userRating === null) {
+      return;
+    }
     const timerId = setTimeout(() => setUserRating(null), HOLD_TIME);
     return () => clearTimeout(timerId);
   }, [userRating]);
 
   const handleClick = (value) => {
-    if (userRating !== null) return;
+    if (userRating !== null) {
+      return;
+    }
     setUserRating(value);
-    if (onRate) onRate(value);
+    if (onRate) {
+      onRate(value);
+    }
   };
 
   const shown = userRating ?? hover ?? rating;
@@ -28,7 +34,7 @@ export default function StarRating({stars = 5, rating = 0, onRate}) {
         <span
           key={i}
           className="star"
-          style={{'--fill': part * 100 + '%'}}
+          style={{'--fill': `${part * 100}%`}}
           onMouseEnter={() => setHover(i)}
           onClick={() => handleClick(i)}
         >
@@ -42,7 +48,7 @@ export default function StarRating({stars = 5, rating = 0, onRate}) {
   return (
     <div className="star-rating" onMouseLeave={() => setHover(null)}>
       {renderStars()}
-      <span className="rating-value">
+      <span className="rating-value" data-testid="rating-value">
         {userRating !== null
           ? `${userRating} (ваша оценка)`
           : rating.toFixed(1)}

@@ -1,6 +1,6 @@
-import masterCover from "../assets/master.jpg";
-import crimeCover from "../assets/crime.jpg";
-import cover1984 from "../assets/1984.jpg";
+import masterCover from '../assets/master.jpg';
+import crimeCover from '../assets/crime.jpg';
+import cover1984 from '../assets/1984.jpg';
 
 export const initialBooks = [
   {
